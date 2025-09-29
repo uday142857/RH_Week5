@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="ToDo.css" />
+    <title>ToDoList</title>
+     <script>
+    
+    document.addEventListener("DOMContentLoaded", () => {
+      const token = localStorage.getItem("token");
+      if (!token) {
+        alert("You must log in first!");
+        window.location.href = "Login.html";
+      }
+    });
+  </script>
+  </head>
+  <body>
+    <h1>ToDoList</h1>
+    <div class="sec">
+      <div class="d1">
+        <input type="text" class="input-data" placeholder="Enter Your ToDo" />
+        <button onclick="addData()">Add</button>
+      </div>
+    </div>
+    <div class="data"></div>
+
+    <script src="ToDo.js"></script>
+  </body>
+</html>
